@@ -17,6 +17,7 @@
 		"@anthropic-ai/sandbox-runtime": "0.0.26"
 	},
 	"overrides": {
-		"shell-quote": "^1.9.0"
+		"shell-quote": "^1.9.0",
+		"zod": "^4.6.6"
 	}
 }
