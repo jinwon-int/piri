@@ -72,16 +72,15 @@
 		"gaxios": {
 			"rimraf": "6.1.2"
 		},
-		"vitest": "4.1.11",
-		"@vitest/coverage-v8": "4.1.11",
-		"@vitest/mocker": "4.1.11",
-		"@vitest/expect": "4.1.11",
-		"@vitest/pretty-format": "4.1.11",
-		"@vitest/runner": "4.1.11",
-		"@vitest/snapshot": "4.1.11",
-		"@vitest/spy": "4.1.11",
-		"@vitest/utils": "4.1.11",
-		"@vitest/worker": "4.1.11",
+		"vitest": "4.1.12",
+		"@vitest/coverage-v8": "4.1.12",
+		"@vitest/mocker": "4.1.12",
+		"@vitest/expect": "4.1.12",
+		"@vitest/pretty-format": "4.1.12",
+		"@vitest/runner": "4.1.12",
+		"@vitest/snapshot": "4.1.12",
+		"@vitest/spy": "4.1.12",
+		"@vitest/utils": "4.1.12",
 		"zod": "^4.6.6"
 	}
 }
