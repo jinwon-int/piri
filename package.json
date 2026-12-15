@@ -81,6 +81,7 @@
 		"@vitest/snapshot": "4.1.11",
 		"@vitest/spy": "4.1.11",
 		"@vitest/utils": "4.1.11",
-		"@vitest/worker": "4.1.11"
+		"@vitest/worker": "4.1.11",
+		"zod": "^4.6.6"
 	}
 }

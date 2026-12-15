@@ -50,6 +50,18 @@ import { type BashOperations, CONFIG_DIR_NAME, createBashTool, getAgentDir } fro
 
 interface SandboxConfig extends SandboxRuntimeConfig {
 	enabled?: boolean;
+	// Redeclared locally: sandbox-runtime ships zod-3-typed .d.ts, and under
+	// zod 4 (forced via the security overrides) its inferred SandboxRuntimeConfig
+	// type loses these members. Runtime behavior is unaffected (schema parse verified).
+	network?: {
+		allowedDomains?: string[];
+		deniedDomains?: string[];
+	};
+	filesystem?: {
+		denyRead?: string[];
+		allowWrite?: string[];
+		denyWrite?: string[];
+	};
 }
 
 const DEFAULT_CONFIG: SandboxConfig = {
